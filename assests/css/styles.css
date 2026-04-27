@@ -1,0 +1,92 @@
+/* Fuente suave y centrado general */
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #e8f0ff, #f7faff);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    height: 100vh;
+    margin: 0;
+    padding-top: 40px;
+    color: #333;
+}
+
+/* Título */
+h1 {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    color: #4a6fa5;
+    margin-bottom: 10px;
+}
+
+/* Texto de turno */
+p {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+/* Tablero */
+.tablero {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    grid-template-rows: repeat(3, 120px);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Celdas */
+.celda {
+    background: #ffffff;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #4a6fa5;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.15s ease, background 0.3s ease;
+}
+
+/* Hover suave */
+.celda:hover {
+    transform: scale(1.05);
+    background: #eef4ff;
+}
+
+/* Cuando la celda está marcada */
+.celda.x {
+    color: #ff6b6b;
+}
+
+.celda.o {
+    color: #4ecdc4;
+}
+
+/* Resultado */
+#Resultado {
+    font-size: 1.4rem;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2d4059;
+}
+
+/* Botón */
+#reiniciar {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: #4a6fa5;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.15s ease;
+}
+
+#reiniciar:hover {
+    background: #3a5a85;
+    transform: scale(1.05);
+}
